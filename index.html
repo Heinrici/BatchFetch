@@ -1,0 +1,18 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>BatchFetch</title>
+<style>
+*{box-sizing:border-box}body{background:#10151e;color:#eef4fa;font:15px Segoe UI,sans-serif;margin:6vh auto;width:min(860px,92%)}header,section{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header{justify-content:space-between}h1{letter-spacing:-1px}b{color:#68e5c3}main{padding:24px;background:#1b2331;border:1px solid #354255;border-radius:18px}textarea,input,button{font:inherit;color:inherit;border:1px solid #435066;border-radius:9px;padding:11px;background:#10151e}textarea{width:100%;margin:10px 0 18px;resize:vertical}input{flex:1;min-width:130px}button{cursor:pointer;background:#293649;font-weight:600}button:hover{border-color:#68e5c3}button:disabled{opacity:.45;cursor:default}#start{background:#68e5c3;color:#10251f}p,small,label{color:#b2c2d6}article{padding:16px 4px;border-bottom:1px solid #354255;overflow-wrap:anywhere}progress{width:100%;height:7px;accent-color:#68e5c3}small{display:block;font-size:14px;margin-top:5px}.error{color:#ffa993}
+</style>
+<header><h1><b>&#8595;</b> BatchFetch</h1><button id="open">Open downloads</button></header>
+<main>
+<label for="links">Paste raw text or add text files</label>
+<input id="files" type="file" multiple accept=".txt,text/plain" style="margin-left:12px">
+<textarea id="links" rows="7" placeholder="Paste one or more https://fuckingfast.co/ links here"></textarea>
+<section><label for="folder">Downloads /</label><input id="folder" value="Compressed" maxlength="80"><button id="start">Start batch</button><button id="stop" disabled>Stop</button></section>
+<p>Only RAR archives from dl.fuckingfast.co pass the file check. Keep this tab open. Complete verification in the file tab if prompted. Ignore any ad popups.</p>
+<small>For unattended downloads, turn off “Ask where to save each file” in your browser. Existing files are kept and duplicates get a numbered name.</small>
+</main>
+<header><h3 id="summary" aria-live="polite">Queue empty</h3><button id="retry" hidden>Retry unfinished</button></header>
+<div id="queue"></div>
+<script src="app.js"></script>
