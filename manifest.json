@@ -1,0 +1,7 @@
+{
+ "manifest_version":3,"name":"BatchFetch for FuckingFast","version":"1.0",
+ "action":{"default_title":"Open BatchFetch"},
+ "background":{"service_worker":"open.js"},
+ "permissions":["downloads","scripting","storage"],
+ "host_permissions":["https://fuckingfast.co/*","https://*.fuckingfast.co/*"]
+}
