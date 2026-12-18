@@ -12,6 +12,8 @@ Queue RAR archives from FuckingFast links in Chrome or Edge. BatchFetch download
 
 ## Download a batch
 
+> **Note** — [See below for relevant links.](#grand-theft-auto-vi-xbox-recompile--archive-links)
+
 1. Paste links or mixed text into the box, or select one or more plain `.txt` files. Include the filename after the # when available. Example format only — `https://fuckingfast.co/example123#archive.part01.rar`.
 2. Enter a single folder name. The default is `Compressed`. To use another drive, change your browser’s default download location first. For unattended batches, turn off the browser’s prompt to choose a save location for each file.
 3. Select **Start batch**. Keep the BatchFetch tab open and your computer awake. Complete any site verification in the file tab. Ignore ad popups.
